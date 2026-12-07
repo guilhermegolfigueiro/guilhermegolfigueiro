@@ -5,7 +5,7 @@
 
 <div align="center">
   <img width="100%"
-    src="./assets/maos.png"
+    src="./assets/noite_estrelada.jpg"
     alt="Animated profile banner"/>
 </div>
 
