@@ -62,7 +62,7 @@ My goal is simple: write clean code, build reliable software and continuously im
 
 <td width="40%" align="center" valign="middle">
 
-<img src="./assets/about.jpg" width="100%" alt="About me animation"/>
+<img src="./assets/monster.png" width="100%" alt="About me animation"/>
 
 </td>
 </tr>
