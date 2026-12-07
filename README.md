@@ -4,7 +4,7 @@
 <!-- ========================================= -->
 
 <div align="center">
-  <img width="100%" height="180"
+  <img width="100%"
     src="./assets/banner.jpg"
     alt="Animated profile banner"/>
 </div>
