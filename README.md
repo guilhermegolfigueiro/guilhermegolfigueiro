@@ -5,7 +5,7 @@
 
 <div align="center">
   <img width="100%"
-    src="./assets/banner.jpg"
+    src="./assets/dino.jpg"
     alt="Animated profile banner"/>
 </div>
 
