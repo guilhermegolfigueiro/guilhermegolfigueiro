@@ -72,8 +72,8 @@ My goal is simple: write clean code, build reliable software and continuously im
 
 <p align="center">
 
-<a href="">
-  <img src="https://github.com/guilhermegolfigueiro" width="45"/>
+<a href="https://github.com/guilhermegolfigueiro">
+  <img src="[https://github.com/guilhermegolfigueiro" width="45](https://skillicons.dev/icons?i=github)"/>
 </a>
 &nbsp;&nbsp;
 
