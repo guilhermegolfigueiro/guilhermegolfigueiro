@@ -5,7 +5,7 @@
 
 <div align="center">
   <img width="100%" height="180"
-    src="./assets/banner.gif"
+    src="./assets/banner.jpg"
     alt="Animated profile banner"/>
 </div>
 
@@ -62,7 +62,7 @@ My goal is simple: write clean code, build reliable software and continuously im
 
 <td width="40%" align="center" valign="middle">
 
-<img src="./assets/about.gif" width="100%" alt="About me animation"/>
+<img src="./assets/about.jpg" width="100%" alt="About me animation"/>
 
 </td>
 </tr>
