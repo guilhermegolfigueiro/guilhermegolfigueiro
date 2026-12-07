@@ -1,6 +1,182 @@
-<img width="2095" height="550" alt="github-header-banner (1)" src="https://i.pinimg.com/1200x/66/f5/22/66f5225675ce29e3448bc5e29b842ae3.jpg" />
 
----
+<!-- ========================================= -->
+<!--                  BANNER                   -->
+<!-- ========================================= -->
 
-I am a 3rd year high school student, at SESI/SENAI Moinho, in Joinville – SC, studying Systems Development.
-I am interested in technology, programming and development of solutions, always seeking to learn and evolve both technically and practically. I was born on 03/30/2009, on the date of writing this text I am 16 years old, the creation of this profile was based on publication needs so that my teachers can see my technical course work.
+<div align="center">
+  <img width="100%" height="180"
+    src="./assets/banner.gif"
+    alt="Animated profile banner"/>
+</div>
+
+<br>
+
+<!-- ========================================= -->
+<!--                 INTRO                     -->
+<!-- ========================================= -->
+
+<h1 align="center">
+  Hi 👋, I'm Guilherme
+</h1>
+
+<h3 align="center">
+  Developer
+</h3>
+
+<p align="center">
+  <samp>Just Code. Build. Repeat.</samp>
+</p>
+
+<p align="center">
+  Building reliable software, exploring new technologies
+  and turning ideas into meaningful projects.
+</p>
+
+<br>
+
+<!-- ========================================= -->
+<!--                ABOUT ME                   -->
+<!-- ========================================= -->
+
+<h2 align="center">🚀 About Me</h2>
+
+<table border="0">
+<tr>
+<td width="60%" valign="top">
+
+**Hello! I'm YOUR NAME**, a developer passionate about technology, software engineering and problem-solving.
+
+I enjoy building applications, developing backend systems and exploring how technology can solve real-world problems.
+
+Currently, I'm focused on:
+
+- Backend Development
+- Software Engineering
+- Data Structures & Algorithms
+- Database Management
+- Learning new technologies
+
+My goal is simple: write clean code, build reliable software and continuously improve as a developer.
+
+</td>
+
+<td width="40%" align="center" valign="middle">
+
+<img src="./assets/about.gif" width="100%" alt="About me animation"/>
+
+</td>
+</tr>
+</table>
+
+<br>
+
+<!-- ========================================= -->
+<!--                 CONNECT                   -->
+<!-- ========================================= -->
+
+<h2 align="center">🤝 Connect</h2>
+
+<p align="center">
+
+<a href="https://github.com/YOUR_USERNAME">
+  <img src="https://skillicons.dev/icons?i=github" width="45"/>
+</a>
+&nbsp;&nbsp;
+
+<a href="https://linkedin.com/in/YOUR_LINKEDIN">
+  <img src="https://skillicons.dev/icons?i=linkedin" width="45"/>
+</a>
+&nbsp;&nbsp;
+
+<a href="mailto:YOUR_EMAIL">
+  <img src="https://skillicons.dev/icons?i=gmail" width="45"/>
+</a>
+
+</p>
+
+<br>
+
+<!-- ========================================= -->
+<!--                TECH STACK                 -->
+<!-- ========================================= -->
+
+<h2 align="center">💻 Tech Stack</h2>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,python,php,js,html,css,bootstrap,mysql,git,github,vscode,arduino&perline=6"/>
+</p>
+
+<br>
+
+<!-- ========================================= -->
+<!--                GITHUB STATS               -->
+<!-- ========================================= -->
+
+<h2 align="center">📊 GitHub Stats</h2>
+
+<div align="center">
+
+  <img
+    width="70%"
+    src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=transparent&hide_border=true&ring=8B8B8B&fire=FFFFFF&currStreakLabel=FFFFFF&sideLabels=AAAAAA&dates=777777"
+    alt="GitHub Streak"
+  />
+
+</div>
+
+<br>
+
+<!-- ========================================= -->
+<!--               ACTIVITY GRAPH              -->
+<!-- ========================================= -->
+
+<h2 align="center">📈 Activity Graph</h2>
+
+<div align="center">
+
+  <img
+    width="100%"
+    src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&bg_color=0d1117&color=ffffff&line=888888&point=ffffff&area=true&area_color=444444&hide_border=true&custom_title=YOUR_USERNAME's%20Contribution%20Graph"
+    alt="GitHub Activity Graph"
+  />
+
+</div>
+
+<br>
+
+<!-- ========================================= -->
+<!--              CONTRIBUTIONS               -->
+<!-- ========================================= -->
+
+<h2 align="center">📅 Contributions</h2>
+
+<div align="center">
+
+  <img
+    width="100%"
+    src="https://ghchart.rshah.org/888888/YOUR_USERNAME"
+    alt="GitHub Contributions"
+  />
+
+</div>
+
+<br>
+
+<!-- ========================================= -->
+<!--                  FOOTER                   -->
+<!-- ========================================= -->
+
+<div align="center">
+
+  <samp>「 Building something meaningful, one line at a time. 」</samp>
+
+  <br><br>
+
+  <img
+    src="https://capsule-render.vercel.app/api?type=rect&color=0d1117&height=2"
+    width="100%"
+  />
+
+  <sub>© YOUR_NAME — All rights reserved.</sub>
+
+</div>
