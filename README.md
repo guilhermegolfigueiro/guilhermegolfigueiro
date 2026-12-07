@@ -30,8 +30,6 @@
   and turning ideas into meaningful projects.
 </p>
 
-<br>
-
 <!-- ========================================= -->
 <!--                ABOUT ME                   -->
 <!-- ========================================= -->
@@ -66,8 +64,6 @@ My goal is simple: write clean code, build reliable software and continuously im
 </tr>
 </table>
 
-<br>
-
 <!-- ========================================= -->
 <!--                 CONNECT                   -->
 <!-- ========================================= -->
@@ -92,8 +88,6 @@ My goal is simple: write clean code, build reliable software and continuously im
 
 </p>
 
-<br>
-
 <!-- ========================================= -->
 <!--                TECH STACK                 -->
 <!-- ========================================= -->
@@ -103,8 +97,6 @@ My goal is simple: write clean code, build reliable software and continuously im
 <p align="center">
   <img src="https://skillicons.dev/icons?i=java,python,php,js,html,css,bootstrap,mysql,git,github,vscode,arduino&perline=6"/>
 </p>
-
-<br>
 
 <!-- ========================================= -->
 <!--                GITHUB STATS               -->
@@ -122,8 +114,6 @@ My goal is simple: write clean code, build reliable software and continuously im
 
 </div>
 
-<br>
-
 <!-- ========================================= -->
 <!--               ACTIVITY GRAPH              -->
 <!-- ========================================= -->
@@ -139,8 +129,6 @@ My goal is simple: write clean code, build reliable software and continuously im
   />
 
 </div>
-
-<br>
 
 <!-- ========================================= -->
 <!--              CONTRIBUTIONS               -->
@@ -158,8 +146,6 @@ My goal is simple: write clean code, build reliable software and continuously im
 
 </div>
 
-<br>
-
 <!-- ========================================= -->
 <!--                  FOOTER                   -->
 <!-- ========================================= -->
@@ -168,13 +154,12 @@ My goal is simple: write clean code, build reliable software and continuously im
 
   <samp>「 Building something meaningful, one line at a time. 」</samp>
 
-  <br><br>
 
   <img
     src="https://capsule-render.vercel.app/api?type=rect&color=0d1117&height=2"
     width="100%"
   />
 
-  <sub>© YOUR_NAME — All rights reserved.</sub>
+  <sub>© Guilherme — All rights reserved.</sub>
 
 </div>
