@@ -19,14 +19,13 @@ Building reliable backend systems with clean architecture and scalable solutions
 
 <img align="right" src="./assets/astro-removebg-preview.png" width="280" alt="Developer Illustration"/>
 
-**Guilherme**, Here  — a final-year Computer Engineering student focused on backend development.
+**Guilherme**, Here  — Systems Development Technician, certified by SESI/SENAI - Moinho.
 
-I enjoy building scalable, production-ready APIs with Python and continuously improving my understanding of real-world backend systems.
+I have a passion for AI-driven development—"vibecoding" is truly what I enjoy most.
 
-Currently, I'm learning **FastAPI, PostgreSQL, SQLAlchemy, Docker, and Redis**, while sharpening my problem-solving skills through **Data Structures & Algorithms**.
+Currently, I am deepening my expertise in PHP, MySQL, and Python.
 
-My goal is simple: write clean code, build reliable software, and grow into a software engineer who creates systems that last.
-
+My goal is simple: to write clean code, build reliable software, and grow as a software engineer by creating systems designed to last.
 <br clear="right"/>
 
  <h2 align="center">🤝 Connect</h2>
