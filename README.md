@@ -5,11 +5,9 @@
 
 <div align="center">
   <img width="100%"
-    src="./assets/dino.jpg"
+    src="./assets/maos.png"
     alt="Animated profile banner"/>
 </div>
-
-<br>
 
 <!-- ========================================= -->
 <!--                 INTRO                     -->
@@ -78,17 +76,17 @@ My goal is simple: write clean code, build reliable software and continuously im
 
 <p align="center">
 
-<a href="https://github.com/YOUR_USERNAME">
-  <img src="https://skillicons.dev/icons?i=github" width="45"/>
+<a href="">
+  <img src="https://github.com/guilhermegolfigueiro" width="45"/>
 </a>
 &nbsp;&nbsp;
 
-<a href="https://linkedin.com/in/YOUR_LINKEDIN">
+<a href="https://www.linkedin.com/in/guilherme-goll-figueir%C3%B3-5ab742366/">
   <img src="https://skillicons.dev/icons?i=linkedin" width="45"/>
 </a>
 &nbsp;&nbsp;
 
-<a href="mailto:YOUR_EMAIL">
+<a href="mailto:guilherme.g.figueiro@gmail.com">
   <img src="https://skillicons.dev/icons?i=gmail" width="45"/>
 </a>
 
